@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">FIXNEAR preview</title>
+  <desc id="desc">Illustrated service marketplace concept map labelled planned and not implemented.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071528"/>
+      <stop offset="1" stop-color="#0d2c4d"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#7ab8ff" stroke-opacity=".09"/>
+    </pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+
+  <g opacity=".5" stroke="#7ab8ff" fill="none">
+    <path d="M120 500C220 430 260 360 360 330S540 300 620 230 790 160 900 190"/>
+    <path d="M170 210C300 250 350 320 470 300S650 240 760 320 900 430 1050 400"/>
+    <path d="M260 560C380 500 470 520 560 450S760 380 900 470"/>
+  </g>
+
+  <g filter="url(#glow)">
+    <path d="M600 168c-41 0-74 33-74 74 0 55 74 132 74 132s74-77 74-132c0-41-33-74-74-74Z" fill="#7ab8ff" opacity=".18"/>
+    <circle cx="600" cy="242" r="34" fill="#7ab8ff"/>
+    <path d="M586 242h28M600 228v28" stroke="#071528" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <g font-family="Space Mono, monospace" font-size="12" letter-spacing="2">
+    <g fill="#d5af69">
+      <circle cx="270" cy="280" r="9"/><text x="292" y="285">CUSTOMER</text>
+      <circle cx="880" cy="180" r="9"/><text x="902" y="185">PROVIDER</text>
+      <circle cx="930" cy="470" r="9"/><text x="952" y="475">REQUEST</text>
+    </g>
+    <g fill="#9fb2c9">
+      <circle cx="360" cy="450" r="6"/><text x="382" y="455">NEARBY</text>
+      <circle cx="760" cy="320" r="6"/><text x="782" y="325">QUOTE</text>
+    </g>
+  </g>
+
+  <g transform="translate(82 76)">
+    <text x="0" y="0" fill="#7ab8ff" font-family="Space Mono, monospace" font-size="14" letter-spacing="3">FIXNEAR / CONCEPT</text>
+    <text x="0" y="70" fill="#eaf2ff" font-family="Cormorant Garamond, serif" font-size="74" letter-spacing="-2">Find help</text>
+    <text x="0" y="132" fill="#eaf2ff" font-family="Cormorant Garamond, serif" font-size="74" letter-spacing="-2">close to home.</text>
+    <text x="2" y="178" fill="#9fb2c9" font-family="Manrope, sans-serif" font-size="17">Service marketplace idea for connecting customers and nearby providers.</text>
+  </g>
+
+  <g transform="translate(82 540)">
+    <rect width="560" height="52" rx="3" fill="#d5af69" fill-opacity=".12" stroke="#d5af69" stroke-opacity=".5"/>
+    <text x="22" y="33" fill="#d5af69" font-family="Space Mono, monospace" font-size="13" letter-spacing="2">PLANNED · NOT IMPLEMENTED</text>
+    <text x="1040" y="33" text-anchor="end" fill="#7ab8ff" font-family="Space Mono, monospace" font-size="12" letter-spacing="2">07 / 08</text>
+  </g>
+</svg>

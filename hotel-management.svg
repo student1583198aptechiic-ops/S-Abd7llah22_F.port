@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Hotel Management System preview</title>
+  <desc id="desc">Illustrated dashboard wireframe labelled React and Vite foundation only.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071528"/>
+      <stop offset="1" stop-color="#12325a"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".03"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#7ab8ff" stroke-opacity=".10"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <circle cx="1080" cy="90" r="180" fill="#7ab8ff" opacity=".08"/>
+  <circle cx="120" cy="610" r="150" fill="#d5af69" opacity=".06"/>
+
+  <g transform="translate(92 74)">
+    <rect width="1016" height="58" rx="4" fill="#ffffff" opacity=".06"/>
+    <circle cx="30" cy="29" r="8" fill="#7ab8ff"/>
+    <circle cx="58" cy="29" r="8" fill="#d5af69"/>
+    <circle cx="86" cy="29" r="8" fill="#ffffff" opacity=".25"/>
+    <text x="122" y="36" fill="#eaf2ff" font-family="Space Mono, monospace" font-size="14" letter-spacing="2">HOTEL / MANAGEMENT SYSTEM</text>
+  </g>
+
+  <g transform="translate(92 158)">
+    <rect width="230" height="420" rx="4" fill="url(#panel)" stroke="#7ab8ff" stroke-opacity=".28"/>
+    <text x="24" y="44" fill="#7ab8ff" font-family="Space Mono, monospace" font-size="13" letter-spacing="2">FOUNDATION</text>
+    <rect x="22" y="70" width="186" height="14" rx="2" fill="#eaf2ff" opacity=".45"/>
+    <rect x="22" y="112" width="140" height="14" rx="2" fill="#eaf2ff" opacity=".25"/>
+    <rect x="22" y="154" width="166" height="14" rx="2" fill="#eaf2ff" opacity=".25"/>
+    <rect x="22" y="196" width="120" height="14" rx="2" fill="#eaf2ff" opacity=".25"/>
+    <rect x="22" y="260" width="186" height="1" fill="#7ab8ff" opacity=".3"/>
+    <text x="22" y="296" fill="#9fb2c9" font-family="Space Mono, monospace" font-size="11" letter-spacing="1">REACT 19 · VITE</text>
+  </g>
+
+  <g transform="translate(350 158)">
+    <rect width="758" height="192" rx="4" fill="url(#panel)" stroke="#7ab8ff" stroke-opacity=".28"/>
+    <text x="28" y="46" fill="#eaf2ff" font-family="Cormorant Garamond, serif" font-size="34">Planned dashboard</text>
+    <text x="28" y="78" fill="#9fb2c9" font-family="Space Mono, monospace" font-size="12" letter-spacing="1">NOT IMPLEMENTED YET</text>
+    <rect x="28" y="108" width="180" height="54" rx="3" fill="#7ab8ff" opacity=".18"/>
+    <rect x="224" y="108" width="180" height="54" rx="3" fill="#d5af69" opacity=".16"/>
+    <rect x="420" y="108" width="180" height="54" rx="3" fill="#ffffff" opacity=".07"/>
+    <rect x="616" y="108" width="114" height="54" rx="3" fill="#ffffff" opacity=".07"/>
+  </g>
+
+  <g transform="translate(350 374)">
+    <rect width="758" height="204" rx="4" fill="url(#panel)" stroke="#d5af69" stroke-opacity=".35"/>
+    <text x="28" y="44" fill="#d5af69" font-family="Space Mono, monospace" font-size="12" letter-spacing="2">CURRENTLY IMPLEMENTED</text>
+    <text x="28" y="92" fill="#eaf2ff" font-family="Cormorant Garamond, serif" font-size="42">Count is 0 → 1</text>
+    <text x="28" y="128" fill="#9fb2c9" font-family="Manrope, sans-serif" font-size="15">React state and Vite build setup.</text>
+    <rect x="28" y="152" width="150" height="34" rx="3" fill="#7ab8ff" opacity=".22"/>
+    <text x="47" y="175" fill="#7ab8ff" font-family="Space Mono, monospace" font-size="12">COUNTER</text>
+  </g>
+
+  <text x="92" y="632" fill="#9fb2c9" font-family="Space Mono, monospace" font-size="12" letter-spacing="2">SHEIKH ABDULLAH FAISAL · PROJECT SHOWCASE</text>
+  <text x="1108" y="632" text-anchor="end" fill="#7ab8ff" font-family="Space Mono, monospace" font-size="12" letter-spacing="2">06 / 08</text>
+</svg>
